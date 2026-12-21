@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Week 1 Submission — Inbox2Action</title>
+  <title>W1_FS_TBI-26201563 — Week 1 Submission Pack</title>
   <style>
     @page {
       size: A4;
-      margin: 13mm 16mm 12mm 16mm;
+      margin: 12mm 15mm 12mm 15mm;
     }
     * {
       box-sizing: border-box;
@@ -17,26 +17,30 @@
       font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
       color: #1e293b;
       line-height: 1.42;
-      font-size: 10pt;
+      font-size: 9.8pt;
       background: #ffffff;
+    }
+    a {
+      color: #1e3a8a;
+      text-decoration: none;
     }
     .header {
       background: #1e3a8a;
       color: #ffffff;
-      padding: 14px 18px;
+      padding: 13px 18px;
       border-radius: 10px;
-      margin-bottom: 14px;
+      margin-bottom: 13px;
       border-bottom: 5px solid #d9f94b;
     }
     .header-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 8.5pt;
+      font-size: 8.3pt;
       letter-spacing: 0.04em;
       text-transform: uppercase;
       color: #dbeafe;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
     .badge {
       background: #d9f94b;
@@ -47,66 +51,96 @@
       font-size: 8pt;
     }
     .header h1 {
-      font-size: 18pt;
+      font-size: 16.5pt;
       font-weight: 800;
       margin-bottom: 2px;
     }
     .header p {
-      font-size: 10pt;
+      font-size: 9.6pt;
       color: #e2e8f0;
-    }
-    .meta-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px 16px;
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 8px;
-      padding: 10px 14px;
-      margin-bottom: 14px;
-      font-size: 9.2pt;
-    }
-    .meta-item strong {
-      display: block;
-      font-size: 8pt;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: #64748b;
-      margin-bottom: 2px;
-    }
-    .meta-item span {
-      color: #0f172a;
-      font-weight: 600;
     }
     .section {
       margin-bottom: 12px;
     }
+    .keep-together {
+      break-inside: avoid;
+    }
     .section-title {
-      font-size: 11pt;
+      font-size: 10.3pt;
       font-weight: 700;
       color: #1e3a8a;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       border-bottom: 2px solid #e2e8f0;
-      padding-bottom: 4px;
-      margin-bottom: 10px;
+      padding-bottom: 3px;
+      margin-bottom: 9px;
       display: flex;
       justify-content: space-between;
       align-items: baseline;
     }
-    .word-count {
-      font-size: 8.5pt;
+    .sub-tag {
+      font-size: 8.2pt;
       font-weight: 600;
       color: #64748b;
       text-transform: none;
       letter-spacing: 0;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px 16px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 9.2pt;
+    }
+    .meta-item strong {
+      display: block;
+      font-size: 7.6pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #64748b;
+      margin-bottom: 1px;
+    }
+    .meta-item span {
+      color: #0f172a;
+      font-weight: 600;
+    }
+    .snapshot-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 9.4pt;
+    }
+    .snapshot-box p {
+      margin-bottom: 7px;
+    }
+    .snapshot-grid {
+      display: grid;
+      grid-template-columns: 0.65fr 1fr 1.35fr;
+      gap: 10px;
+      padding-top: 7px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 9pt;
+    }
+    .snapshot-grid strong {
+      display: block;
+      font-size: 7.6pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #64748b;
+      margin-bottom: 2px;
     }
     .brief-box {
       background: #ffffff;
       border: 1px solid #cbd5e1;
       border-left: 4px solid #1e3a8a;
       border-radius: 6px;
-      padding: 12px 14px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+      break-inside: avoid;
     }
     .brief-box p {
       margin-bottom: 6px;
@@ -115,27 +149,28 @@
       margin-bottom: 0;
     }
     .brief-box ol {
-      margin: 6px 0 8px 20px;
+      margin: 5px 0 7px 20px;
     }
     .brief-box li {
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
     .two-col {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
-      gap: 14px;
+      gap: 12px;
+      break-inside: avoid;
     }
     .card {
       background: #f8fafc;
       border: 1px solid #e2e8f0;
       border-radius: 8px;
-      padding: 12px 14px;
-      font-size: 9.5pt;
+      padding: 10px 13px;
+      font-size: 9.2pt;
     }
     .card h3 {
-      font-size: 9.5pt;
+      font-size: 9pt;
       color: #1e3a8a;
-      margin-bottom: 8px;
+      margin-bottom: 7px;
       text-transform: uppercase;
       letter-spacing: 0.03em;
     }
@@ -143,8 +178,8 @@
       list-style: none;
     }
     .checklist li {
-      margin-bottom: 5px;
-      padding-left: 18px;
+      margin-bottom: 4px;
+      padding-left: 16px;
       position: relative;
     }
     .checklist li::before {
@@ -154,69 +189,168 @@
       color: #15803d;
       font-weight: 700;
     }
-    .checklist li.pending::before {
-      content: "○";
-      color: #64748b;
+    .outcomes-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9.2pt;
     }
-    .approval-box {
-      border: 1px dashed #94a3b8;
+    .outcomes-table th,
+    .outcomes-table td {
+      border: 1px solid #cbd5e1;
+      padding: 6px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .outcomes-table th {
+      background: #eff6ff;
+      color: #1e3a8a;
+      font-size: 8.4pt;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .status-pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 8pt;
+      font-weight: 700;
+    }
+    .status-met {
+      background: #dcfce7;
+      color: #166534;
+    }
+    .status-partly {
+      background: #fef9c3;
+      color: #854d0e;
+    }
+    .admin-box {
+      border: 1.5px dashed #94a3b8;
       border-radius: 8px;
       padding: 12px 14px;
       background: #ffffff;
-      font-size: 9.5pt;
+      font-size: 9.2pt;
     }
-    .approval-row {
-      margin-top: 10px;
-      padding-top: 8px;
-      border-top: 1px solid #e2e8f0;
-      display: flex;
-      justify-content: space-between;
+    .admin-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 18px;
+      margin-top: 8px;
       color: #475569;
-      font-size: 9pt;
+    }
+    .admin-field {
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 14px;
+      font-size: 8.8pt;
+    }
+    .admin-remarks {
+      margin-top: 10px;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      min-height: 52px;
+      padding: 6px 10px;
+      color: #64748b;
+      font-size: 8.5pt;
+    }
+    .page-break {
+      page-break-before: always;
     }
     .footer {
-      margin-top: 10px;
+      margin-top: 12px;
       text-align: center;
-      font-size: 8.2pt;
+      font-size: 8pt;
       color: #64748b;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 6px;
     }
   </style>
 </head>
 <body>
   <div class="header">
     <div class="header-top">
-      <span>TBI-GEU Winter Internship Program 2026</span>
-      <span class="badge">Week 1 Submission</span>
+      <span>TBI-GEU Winter Internship Program 2026–27</span>
+      <span class="badge">W1_FS_TBI-26201563</span>
     </div>
-    <h1>Inbox2Action — Messy Notice &amp; Deadline Extractor</h1>
-    <p>Week 1: Orientation &amp; Project Setup (21–27 December 2026)</p>
+    <h1>Weekly Submission Pack — Week 1</h1>
+    <p>Inbox2Action — Messy Notice &amp; Deadline Extractor (Onboarding &amp; Topic Selection)</p>
   </div>
 
-  <div class="meta-grid">
-    <div class="meta-item">
-      <strong>Intern / GitHub Handle</strong>
-      <span>yatharth-20</span>
-    </div>
-    <div class="meta-item">
-      <strong>Project Area</strong>
-      <span>Productivity / Campus Life (Open Innovation)</span>
-    </div>
-    <div class="meta-item">
-      <strong>GitHub Repository</strong>
-      <span>https://github.com/yatharth-20/inbox2action</span>
-    </div>
-    <div class="meta-item">
-      <strong>Submission Deadline</strong>
-      <span>Sunday, 27 December 2026, 11:59 PM IST</span>
-    </div>
-  </div>
-
+  <!-- SECTION A -->
   <div class="section">
     <div class="section-title">
-      <span>Project Brief</span>
-      <span class="word-count">~200 words</span>
+      <span>Section A: Header</span>
+      <span class="sub-tag">Per Offer Letter &amp; SOP Clause 4.3</span>
+    </div>
+    <div class="meta-grid">
+      <div class="meta-item">
+        <strong>Intern Name</strong>
+        <span>Yatharth Verma</span>
+      </div>
+      <div class="meta-item">
+        <strong>Intern ID</strong>
+        <span>TBI-26201563</span>
+      </div>
+      <div class="meta-item">
+        <strong>Track / Domain</strong>
+        <span>AI-Assisted Full Stack Web Development (FS)</span>
+      </div>
+      <div class="meta-item">
+        <strong>Program Week</strong>
+        <span>Week 1 (21–27 December 2026)</span>
+      </div>
+      <div class="meta-item">
+        <strong>Institution</strong>
+        <span>Graphic Era Deemed to be University</span>
+      </div>
+      <div class="meta-item">
+        <strong>Email / Contact</strong>
+        <span>vermayath2023@gmail.com | +91 9027190792</span>
+      </div>
+      <div class="meta-item">
+        <strong>GitHub Repository</strong>
+        <span><a href="https://github.com/yatharth-20/inbox2action">https://github.com/yatharth-20/inbox2action</a></span>
+      </div>
+      <div class="meta-item">
+        <strong>Submission Deadline</strong>
+        <span>Sunday, 27 December 2026, 11:59 PM IST</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION B -->
+  <div class="section">
+    <div class="section-title">
+      <span>Section B: Progress Snapshot</span>
+      <span class="sub-tag">Planned vs. Completed, Hours, Blockers &amp; Next Week Plan</span>
+    </div>
+    <div class="snapshot-box">
+      <p>
+        <strong>Planned vs. Completed:</strong> Planned to attend Program orientations, verify the local full-stack development toolkit, select an Open Innovation project idea, write the ~200-word Project Brief, and initialize the GitHub repository and hosting setup. Completed all Week 1 onboarding and setup tasks: verified VS Code, Node.js (v25.9.0), and Git (v2.51.0), finalized the <em>Inbox2Action</em> project concept and brief, initialized and pushed the repository (<code>yatharth-20/inbox2action</code>), and connected Vercel with the GitHub Student Developer Pack active.
+      </p>
+      <div class="snapshot-grid">
+        <div>
+          <strong>Hours Spent</strong>
+          <span>~10 hours (Week 1 setup, orientation &amp; brief drafting)</span>
+        </div>
+        <div>
+          <strong>Blockers</strong>
+          <span>None — awaiting PoC review and approval of the Week 1 Project Brief.</span>
+        </div>
+        <div>
+          <strong>Plan for Week 2</strong>
+          <span>Scaffold the Next.js + Tailwind CSS app, define database schema and API routes, and build initial Notice Input &amp; Timeline UI after PoC approval.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION C -->
+  <div class="section">
+    <div class="section-title">
+      <span>Section C: Deliverables</span>
+      <span class="sub-tag">Project Brief (~200 words) &amp; Setup Evidence</span>
     </div>
     <div class="brief-box">
+      <p><strong>Project Area:</strong> Productivity / Campus Life (Open Innovation)</p>
       <p><strong>Inbox2Action</strong> is a campus web app under Open Innovation (Productivity) that turns scattered college notices into one clean personal schedule.</p>
       <p><strong>Target Users:</strong> College students and club coordinators who miss exam dates, fee deadlines, internship forms, or club updates buried inside busy WhatsApp groups, emails, and PDF circulars.</p>
       <p><strong>Core Features:</strong></p>
@@ -230,33 +364,91 @@
       <p><strong>AI Feature:</strong> An automated extraction engine that reads messy notices or PDFs and pulls out the exact date, time, venue, links, and steps into an editable task card.</p>
       <p><strong>Tech Stack:</strong> Next.js, React, Node.js, and Tailwind CSS, hosted on Vercel via GitHub.</p>
     </div>
+
+    <div class="two-col">
+      <div class="card">
+        <h3>Week 1 Setup Checklist</h3>
+        <ul class="checklist">
+          <li>VS Code, Node.js (v25.9.0), and Git (v2.51.0) verified</li>
+          <li>Project area &amp; app idea locked (<code>Inbox2Action</code>)</li>
+          <li>~200-word Project Brief finalized (<code>PROJECT_BRIEF.md</code>)</li>
+          <li>GitHub repository pushed (<code>yatharth-20/inbox2action</code>)</li>
+          <li>Vercel connected &amp; GitHub Student Developer Pack active</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>AI Usage Disclosure (SOP Clause 7.2)</h3>
+        <p style="color: #334155; font-size: 8.9pt;">
+          Generative AI tools were used responsibly to assist with brainstorming project structure, refining formatting, and drafting the HTML/PDF submission template. All project ideas, technical choices, repository setup, and final wording were reviewed, edited, and verified by the Intern. No confidential TBI-GEU data was shared with external AI tools.
+        </p>
+      </div>
+    </div>
   </div>
 
-  <div class="two-col">
-    <div class="card">
-      <h3>Week 1 Setup Checklist</h3>
-      <ul class="checklist">
-        <li>VS Code, Node.js (v25.9.0), and Git (v2.51.0) installed</li>
-        <li>Project area &amp; app idea locked (Inbox2Action)</li>
-        <li>200-word Project Brief finalized</li>
-        <li>Git repository pushed to GitHub (<code>yatharth-20/inbox2action</code>)</li>
-        <li>Vercel connected &amp; GitHub Student Developer Pack active</li>
-      </ul>
+  <!-- SECTION D -->
+  <div class="section keep-together">
+    <div class="section-title">
+      <span>Section D: Learning-Outcome Self-Check</span>
+      <span class="sub-tag">Self-Assessment: Met / Partly / Not yet</span>
     </div>
+    <table class="outcomes-table">
+      <thead>
+        <tr>
+          <th style="width: 58%;">Week 1 Learning Outcome</th>
+          <th style="width: 14%;">Status</th>
+          <th style="width: 28%;">Evidence / Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Configure and verify local full-stack development environment (VS Code, Node.js, Git).</td>
+          <td><span class="status-pill status-met">Met</span></td>
+          <td>Node.js v25.9.0 &amp; Git v2.51.0 verified locally.</td>
+        </tr>
+        <tr>
+          <td>Initialize version control repository on GitHub and connect cloud deployment account (Vercel).</td>
+          <td><span class="status-pill status-met">Met</span></td>
+          <td><code>github.com/yatharth-20/inbox2action</code> live; Vercel &amp; Student Pack active.</td>
+        </tr>
+        <tr>
+          <td>Scope a full-stack AI-assisted web app with problem statement, features, AI capability, and tech stack.</td>
+          <td><span class="status-pill status-met">Met</span></td>
+          <td>~200-word Project Brief committed in <code>PROJECT_BRIEF.md</code>.</td>
+        </tr>
+        <tr>
+          <td>Obtain Point of Contact (PoC) approval on the Week 1 Project Brief before Week 2 build phase.</td>
+          <td><span class="status-pill status-partly">Partly</span></td>
+          <td>Brief finalized and submitted; pending PoC review.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
 
-    <div class="approval-box">
-      <h3 style="font-size: 9.5pt; color: #1e3a8a; text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 6px;">PoC Approval</h3>
-      <p style="color: #475569; font-size: 9pt;">Status: <strong>Pending PoC Review</strong></p>
-      <p style="color: #64748b; font-size: 8.5pt; margin-top: 6px;">Point of Contact (PoC) reviews and approves the Project Brief above before Week 2 development begins.</p>
-      <div class="approval-row">
-        <span>PoC Name: _______________</span>
-        <span>Date: ___/12/2026</span>
+  <!-- SECTION E -->
+  <div class="section keep-together">
+    <div class="section-title">
+      <span>Section E: Admin Assessment</span>
+      <span class="sub-tag">To be completed by Program Team &amp; PoC (Leave Blank)</span>
+    </div>
+    <div class="admin-box">
+      <p style="color: #475569; font-size: 9pt;">
+        <strong>Week 1 Project Brief Decision:</strong> &nbsp;&nbsp; ☐ Approved &nbsp;&nbsp;&nbsp;&nbsp; ☐ Revisions Requested &nbsp;&nbsp;&nbsp;&nbsp; ☐ Incomplete
+      </p>
+      <div class="admin-grid">
+        <div class="admin-field"><strong>PoC Name:</strong></div>
+        <div class="admin-field"><strong>Review Date:</strong></div>
+        <div class="admin-field"><strong>PoC / Admin Signature:</strong></div>
+        <div class="admin-field"><strong>Weekly Status / Score:</strong></div>
+      </div>
+      <div class="admin-remarks">
+        <strong>Remarks / Feedback (Program Team / PoC):</strong>
       </div>
     </div>
   </div>
 
   <div class="footer">
-    Graphic Era (Deemed to be University) — Technology Business Incubator (TBI-GEU) | Winter Internship Program 2026
+    Technology Business Incubator – Graphic Era (Deemed to be University) (TBI-GEU) | Winter Internship Program 2026–27 | Intern ID: TBI-26201563
   </div>
 </body>
 </html>

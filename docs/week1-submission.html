@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Week 1 Submission — StudyPulse AI</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 13mm 16mm 12mm 16mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      color: #1e293b;
+      line-height: 1.42;
+      font-size: 10pt;
+      background: #ffffff;
+    }
+    .header {
+      background: #1e3a8a;
+      color: #ffffff;
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      border-bottom: 5px solid #d9f94b;
+    }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 8.5pt;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #dbeafe;
+      margin-bottom: 6px;
+    }
+    .badge {
+      background: #d9f94b;
+      color: #0f172a;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 4px;
+      font-size: 8pt;
+    }
+    .header h1 {
+      font-size: 19pt;
+      font-weight: 800;
+      margin-bottom: 2px;
+    }
+    .header p {
+      font-size: 10pt;
+      color: #e2e8f0;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 16px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      font-size: 9.2pt;
+    }
+    .meta-item strong {
+      display: block;
+      font-size: 8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #64748b;
+      margin-bottom: 2px;
+    }
+    .meta-item span {
+      color: #0f172a;
+      font-weight: 600;
+    }
+    .section {
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .word-count {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #64748b;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .brief-box {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #1e3a8a;
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+    .brief-box p {
+      margin-bottom: 6px;
+    }
+    .brief-box p:last-child {
+      margin-bottom: 0;
+    }
+    .brief-box ol {
+      margin: 6px 0 8px 20px;
+    }
+    .brief-box li {
+      margin-bottom: 4px;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+    }
+    .card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 9.5pt;
+    }
+    .card h3 {
+      font-size: 9.5pt;
+      color: #1e3a8a;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .checklist {
+      list-style: none;
+    }
+    .checklist li {
+      margin-bottom: 5px;
+      padding-left: 18px;
+      position: relative;
+    }
+    .checklist li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #15803d;
+      font-weight: 700;
+    }
+    .checklist li.pending::before {
+      content: "○";
+      color: #64748b;
+    }
+    .approval-box {
+      border: 1px dashed #94a3b8;
+      border-radius: 8px;
+      padding: 12px 14px;
+      background: #ffffff;
+      font-size: 9.5pt;
+    }
+    .approval-row {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      color: #475569;
+      font-size: 9pt;
+    }
+    .footer {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 8.2pt;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="header-top">
+      <span>TBI-GEU Winter Internship Program 2026</span>
+      <span class="badge">Week 1 Submission</span>
+    </div>
+    <h1>StudyPulse AI — AI Study Companion</h1>
+    <p>Week 1: Orientation &amp; Project Setup (21–27 December 2026)</p>
+  </div>
+
+  <div class="meta-grid">
+    <div class="meta-item">
+      <strong>Intern / GitHub Handle</strong>
+      <span>yatharth-20</span>
+    </div>
+    <div class="meta-item">
+      <strong>Project Area</strong>
+      <span>EdTech (Open Innovation)</span>
+    </div>
+    <div class="meta-item">
+      <strong>GitHub Repository</strong>
+      <span>https://github.com/yatharth-20/studypulse-ai</span>
+    </div>
+    <div class="meta-item">
+      <strong>Submission Deadline</strong>
+      <span>Sunday, 27 December 2026, 11:59 PM IST</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">
+      <span>Project Brief</span>
+      <span class="word-count">~200 words</span>
+    </div>
+    <div class="brief-box">
+      <p><strong>StudyPulse AI</strong> is a web-based AI Study Companion designed under the EdTech (Open Innovation) track to help students turn raw study material into active revision tools in seconds.</p>
+      <p><strong>Target Users:</strong> College and university students who struggle to revise dense lecture notes, slide decks, and PDF handouts efficiently before quizzes and semester exams.</p>
+      <p><strong>Core Features:</strong></p>
+      <ol>
+        <li><strong>Notes &amp; PDF Upload:</strong> Upload lecture PDFs, slides, or typed notes into organized subject folders.</li>
+        <li><strong>Revision Dashboard:</strong> Track subjects, daily study streaks, mastery progress, and upcoming exam countdowns in one workspace.</li>
+        <li><strong>Spaced-Repetition Flashcards:</strong> Practice auto-generated Q&amp;A flashcards with confidence ratings that automatically resurface weaker topics.</li>
+        <li><strong>Interactive Practice Quizzes:</strong> Take timed multiple-choice quizzes with instant scoring and clear answer explanations to verify retention.</li>
+        <li><strong>Study Export:</strong> Save summaries and flashcard decks for quick offline revision or peer study sessions.</li>
+      </ol>
+      <p><strong>AI Feature:</strong> An integrated <strong>AI Study Engine</strong> that analyzes uploaded notes or PDFs to automatically generate concise topic summaries, key-concept flashcards, and tailored multiple-choice practice questions grounded in the student's own material.</p>
+      <p><strong>Tech Stack &amp; Deployment:</strong> Built with Next.js, React, Node.js, and Tailwind CSS, version-controlled on GitHub, and deployed on Vercel for fast, accessible web delivery.</p>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <h3>Week 1 Setup Checklist</h3>
+      <ul class="checklist">
+        <li>VS Code, Node.js (v25.9.0), and Git (v2.51.0) installed</li>
+        <li>Project area &amp; app idea locked (StudyPulse AI)</li>
+        <li>200-word Project Brief finalized</li>
+        <li>Git repository initialized with README &amp; .gitignore</li>
+        <li class="pending">GitHub remote pushed &amp; Vercel connected</li>
+        <li class="pending">GitHub Student Developer Pack &amp; Copilot/Cursor active</li>
+      </ul>
+    </div>
+
+    <div class="approval-box">
+      <h3 style="font-size: 9.5pt; color: #1e3a8a; text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 6px;">PoC Approval</h3>
+      <p style="color: #475569; font-size: 9pt;">Status: <strong>Pending PoC Review</strong></p>
+      <p style="color: #64748b; font-size: 8.5pt; margin-top: 6px;">Point of Contact (PoC) reviews and approves the Project Brief above before Week 2 development begins.</p>
+      <div class="approval-row">
+        <span>PoC Name: _______________</span>
+        <span>Date: ___/12/2026</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Graphic Era (Deemed to be University) — Technology Business Incubator (TBI-GEU) | Winter Internship Program 2026
+  </div>
+</body>
+</html>

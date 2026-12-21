@@ -1,34 +1,38 @@
-# StudyPulse AI
+# Inbox2Action
 
-> **AI Study Companion** — Upload lecture notes or PDFs to generate instant summaries, spaced-repetition flashcards, and interactive practice quizzes.
+> **Messy Notice & Deadline Extractor** — Turn unstructured WhatsApp messages, emails, and PDF circulars into structured tasks, reminders, and calendar events in one click.
 
 **Program:** TBI-GEU Winter Internship Program 2026  
-**Project Area:** EdTech (Open Innovation)  
+**Project Area:** Productivity / Campus Life (Open Innovation)  
 **Status:** Week 1 — Orientation & Project Setup
 
 ---
 
+## Problem Statement
+
+Important dates—exam schedules, fee deadlines, internship submissions, and club events—frequently get buried in long WhatsApp groups, forwarded emails, and dense PDF circulars.
+
 ## Target User
 
-College and university students who need a faster, more active way to revise dense lecture notes, slide decks, and PDF handouts before exams.
+College students and club coordinators managing multiple academic, placement, and extracurricular deadlines across fragmented communication channels.
 
 ## Core Features
 
-1. **Notes & PDF Upload** — Upload PDFs, slides, or plain text notes organized by subject.
-2. **Revision Dashboard** — Track subjects, study streaks, mastery progress, and exam countdowns.
-3. **Spaced-Repetition Flashcards** — Review Q&A flashcards with confidence ratings that prioritize weaker topics.
-4. **Interactive Practice Quizzes** — Take timed multiple-choice quizzes with instant grading and explanations.
-5. **Study Export** — Export summaries and flashcard decks for offline review.
+1. **Multi-Format Input** — Paste raw WhatsApp/email text or upload circular PDFs and screenshots.
+2. **Unified Deadline Calendar** — View all extracted deadlines in one clean, filterable timeline and calendar view.
+3. **Priority Reminders** — Highlight urgent upcoming dates with countdown badges and task status tracking.
+4. **One-Click Calendar Export** — Export any extracted deadline as an `.ics` file for instant Google Calendar / Apple Calendar sync.
+5. **Action Checklists** — Track required documents, portal links, and submission steps for every notice.
 
 ## AI Feature
 
-- **AI Study Engine:** Automatically parses uploaded notes/PDFs to generate structured summaries, key-concept flashcards, and custom multiple-choice practice quizzes grounded in the student's uploaded content.
+- **AI Deadline & Action Extractor:** Parses messy WhatsApp messages, emails, or PDF circulars into structured actionable items containing exact dates, times, venues, links, and required documents.
 
 ## Planned Tech Stack
 
 - **Frontend:** Next.js (React) + Tailwind CSS
 - **Backend / API:** Node.js (Next.js API Routes)
-- **AI Integration:** LLM API for summarization, flashcard extraction, and quiz generation
+- **AI Integration:** LLM API for structured extraction of dates, tasks, venues, and document requirements
 - **Hosting & CI/CD:** Vercel + GitHub
 
 ## Repository Structure
@@ -46,7 +50,7 @@ College and university students who need a faster, more active way to revise den
 ## Week 1 Checklist
 
 - [x] Dev environment verified (VS Code, Node.js, Git)
-- [x] Project area and app idea locked (`StudyPulse AI`)
+- [x] Project area and app idea locked (`Inbox2Action`)
 - [x] 200-word Project Brief written (`PROJECT_BRIEF.md`)
 - [x] Local Git repository initialized
 - [x] Week 1 Submission PDF generated (`docs/Week1_Submission.pdf`)

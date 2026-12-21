@@ -55,4 +55,4 @@ College students and club coordinators tracking academic, placement, and event d
 - [x] GitHub repository initialized and pushed (`yatharth-20/inbox2action`)
 - [x] Week 1 Submission PDF generated (`docs/Week1_Submission.pdf`)
 - [ ] PoC approval on Project Brief
-- [ ] Connect Vercel & activate GitHub Student Developer Pack
+- [x] Connect Vercel & activate GitHub Student Developer Pack

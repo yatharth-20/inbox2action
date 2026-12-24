@@ -1,47 +1,54 @@
 # Inbox2Action
 
-> **Campus Notice & Deadline Organizer** — Turn scattered WhatsApp messages, emails, and college PDF circulars into a clean personal schedule.
+> Inbox2Action turns scattered college WhatsApp messages, emails, and PDF circulars into a clean, role-based campus deadline organizer.
 
-**Program:** TBI-GEU Winter Internship Program 2026  
-**Project Area:** Productivity / Campus Life (Open Innovation)  
+**Program:** TBI-GEU Winter Internship Program 2026–27 (AI-Assisted Full Stack Web Development)  
+**Intern:** Yatharth Verma (`TBI-26201563`)  
+**Project Area:** Campus and community services  
 **Status:** Week 1 — Orientation & Project Setup
 
 ---
 
-## Problem
+## Problem & Target Users
 
-Exam dates, fee deadlines, internship forms, and club updates frequently get lost inside busy WhatsApp groups, email threads, and long PDF circulars.
-
-## Target Users
-
-College students and club coordinators tracking academic, placement, and event deadlines across multiple channels.
+Undergraduate students and student club coordinators at universities juggle exam schedules, fee deadlines, internship forms, and club events across busy chat groups, email threads, and long PDF circulars, frequently missing critical dates.
 
 ## Core Features
 
-1. **Quick Notice Input** — Paste raw chat/email text or upload PDF circulars and screenshots.
-2. **Deadline Timeline** — View upcoming dates in a chronological list and monthly calendar, filtered by category.
-3. **Priority Tracking** — Track status (`Pending`, `In Progress`, `Done`) with countdown badges for approaching dates.
-4. **Calendar Sync (`.ics`)** — Export any deadline to Google Calendar or Apple Calendar in one click.
-5. **Requirement Checklists** — Keep room numbers, portal links, and required documents attached as checkable items.
+- **Quick Notice Input:** Paste raw text or upload college PDF circulars and screenshots for instant parsing.
+- **Role-Based Accounts:** Students manage personal schedules while club coordinators publish verified campus announcements.
+- **Deadline Timeline:** View upcoming dates in a chronological list and calendar, filtered by exams, fees, or clubs.
+- **Priority & Checklists:** Track task status with countdown badges, portal links, room numbers, and document checklists.
+- **Calendar Sync (.ics):** Export any deadline to Google or Apple Calendar in one click.
 
 ## AI Feature
 
-- **Automated Notice Extractor:** Reads messy messages or PDFs and pulls out the exact date, time, venue, links, and action steps into an editable task card.
+- **Automated Notice Extractor:** Powered by the **Google Gemini API** to extract dates, times, venues, links, and action steps from messy text, PDFs, and screenshots into structured JSON task cards.
 
-## Planned Tech Stack
+## Tech Stack
 
-- **Frontend:** Next.js (React) + Tailwind CSS
-- **Backend / API:** Node.js (Next.js API Routes)
-- **Hosting & Version Control:** Vercel + GitHub
+- **Frontend:** Next.js (React)
+- **Styling:** Tailwind CSS
+- **Backend:** Node.js (Express)
+- **Database:** MongoDB (Atlas)
+- **Authentication:** JWT with role-based access (Student / Club Coordinator)
+- **AI API:** Google Gemini API
+- **Deployment:** Vercel (frontend) + Render (backend)
+
+## Setup — coming soon
+
+Local setup instructions, environment variable templates, and run scripts for `/frontend` and `/backend` will be added in Week 2 once the Project Brief is approved by the PoC.
 
 ## Repository Structure
 
 ```text
 .
-├── PROJECT_BRIEF.md          # ~200-word Project Brief for PoC approval
+├── frontend/                  # Next.js + Tailwind CSS application (placeholder)
+├── backend/                   # Node.js (Express) + MongoDB + Gemini API (placeholder)
 ├── docs/
-│   ├── week1-submission.html # Source template for Week 1 PDF
-│   └── Week1_Submission.pdf  # Ready-to-submit Week 1 PDF
+│   ├── week1-submission.html  # Source template for Week 1 Submission Pack
+│   └── W1_FS_TBI-26201563.pdf # Ready-to-submit Week 1 PDF
+├── PROJECT_BRIEF.md           # 200-word Project Brief for PoC approval
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -49,10 +56,11 @@ College students and club coordinators tracking academic, placement, and event d
 
 ## Week 1 Checklist
 
-- [x] Dev environment verified (VS Code, Node.js, Git)
+- [x] Dev environment verified (VS Code, Node.js, Git, AI coding assistant)
 - [x] Project area and app idea locked (`Inbox2Action`)
-- [x] ~200-word Project Brief finalized (`PROJECT_BRIEF.md`)
-- [x] GitHub repository initialized and pushed (`yatharth-20/inbox2action`)
-- [x] Week 1 Submission PDF generated (`docs/Week1_Submission.pdf`)
+- [x] 200-word Project Brief finalized (`PROJECT_BRIEF.md`)
+- [x] Folder structure initialized (`/frontend`, `/backend`) with `.gitignore` and `README.md`
+- [x] GitHub repository pushed (`yatharth-20/inbox2action`)
+- [x] Vercel connected & GitHub Student Developer Pack active
+- [x] Week 1 Submission Pack generated (`docs/W1_FS_TBI-26201563.pdf`)
 - [ ] PoC approval on Project Brief
-- [x] Connect Vercel & activate GitHub Student Developer Pack

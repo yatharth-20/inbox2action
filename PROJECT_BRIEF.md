@@ -1,21 +1,20 @@
 # Project Brief — Inbox2Action
 
-**Project Area:** Productivity / Campus Life (Open Innovation)  
-**Program:** TBI-GEU Winter Internship Program 2026 — Week 1  
+**App Name:** Inbox2Action
 
----
+**Project Area:** Campus and community services
 
-**Inbox2Action** is a campus web app under Open Innovation (Productivity) that turns scattered college notices into one clean personal schedule.
+**One-Line Pitch:** Inbox2Action turns scattered college WhatsApp messages, emails, and PDF circulars into a clean, role-based campus deadline organizer.
 
-**Target Users:** College students and club coordinators who miss exam dates, fee deadlines, internship forms, or club updates buried inside busy WhatsApp groups, emails, and PDF circulars.
+**Target User:** Undergraduate students and student club coordinators at universities who juggle exam schedules, fee deadlines, internship forms, and club events across busy chat groups, email threads, and long PDF circulars, frequently missing critical dates.
 
 **Core Features:**
-1. **Quick Notice Input:** Paste raw chat or email text, or upload college PDF circulars and screenshots directly.
-2. **Deadline Timeline:** See every upcoming date in one chronological list and monthly calendar, filtered by exams, fees, or clubs.
-3. **Priority Tracking:** Mark tasks as pending, in progress, or done, with clear countdown badges for approaching dates.
-4. **Calendar Sync (.ics):** Download any deadline as a `.ics` file to add straight to Google or Apple Calendar.
-5. **Requirement Checklists:** Save details like room numbers, form links, or documents to carry as simple checkable items.
+- **Quick Notice Input:** Paste raw text or upload college PDF circulars and screenshots for instant parsing.
+- **Role-Based Accounts:** Students manage personal schedules while club coordinators publish verified campus announcements.
+- **Deadline Timeline:** View upcoming dates in a chronological list and calendar, filtered by exams, fees, or clubs.
+- **Priority & Checklists:** Track task status with countdown badges, portal links, room numbers, and document checklists.
+- **Calendar Sync (.ics):** Export any deadline to Google or Apple Calendar in one click.
 
-**AI Feature:** An automated extraction engine that reads messy notices or PDFs and pulls out the exact date, time, venue, links, and steps into an editable task card.
+**AI Feature:** Automated Notice Extractor powered by the Google Gemini API, chosen for its generous free tier and reliable structured JSON extraction from messy text, PDFs, and screenshots into editable task cards.
 
-**Tech Stack:** Next.js, React, Node.js, and Tailwind CSS, hosted on Vercel via GitHub.
+**Tech Stack:** Frontend: Next.js (React); Styling: Tailwind CSS; Backend: Node.js (Express); Database: MongoDB (Atlas); Auth: JWT with role-based access; Deployment: Vercel (frontend) + Render (backend).

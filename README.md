@@ -46,7 +46,6 @@ Local setup instructions, environment variable templates, and run scripts for `/
 ├── frontend/                  # Next.js + Tailwind CSS application (placeholder)
 ├── backend/                   # Node.js (Express) + MongoDB + Gemini API (placeholder)
 ├── docs/
-│   ├── week1-submission.html  # Source template for Week 1 Submission Pack
 │   └── W1_FS_TBI-26201563.pdf # Ready-to-submit Week 1 PDF
 ├── PROJECT_BRIEF.md           # 200-word Project Brief for PoC approval
 ├── .gitignore

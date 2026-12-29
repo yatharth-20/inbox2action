@@ -5,7 +5,7 @@
 **Program:** TBI-GEU Winter Internship Program 2026–27 (AI-Assisted Full Stack Web Development)  
 **Intern:** Yatharth Verma (`TBI-26201563`)  
 **Project Area:** Campus and community services  
-**Status:** Week 1 — Orientation & Project Setup
+**Status:** Week 2 — Frontend Foundations (Next.js App Router + Tailwind CSS)
 
 ---
 
@@ -27,39 +27,62 @@ Undergraduate students and student club coordinators at universities juggle exam
 
 ## Tech Stack
 
-- **Frontend:** Next.js (React)
-- **Styling:** Tailwind CSS
-- **Backend:** Node.js (Express)
-- **Database:** MongoDB (Atlas)
-- **Authentication:** JWT with role-based access (Student / Club Coordinator)
-- **AI API:** Google Gemini API
+- **Frontend:** Next.js (React, App Router)
+- **Styling:** Tailwind CSS v4
+- **Backend:** Node.js (Express) *(Week 3+)*
+- **Database:** MongoDB (Atlas) *(Week 3+)*
+- **Authentication:** JWT with role-based access (Student / Club Coordinator) *(Week 5)*
+- **AI API:** Google Gemini API *(Week 7)*
 - **Deployment:** Vercel (frontend) + Render (backend)
 
-## Setup — coming soon
+## Setup
 
-Local setup instructions, environment variable templates, and run scripts for `/frontend` and `/backend` will be added in Week 2 once the Project Brief is approved by the PoC.
+### Frontend (Week 2 Skeleton)
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000` to view the running frontend skeleton (`/`, `/dashboard`, `/extractor`, `/about`, `/login`).
+
+### Backend — coming soon
+
+Backend API setup instructions, MongoDB schemas, and `.env.example` will be added in Week 3.
 
 ## Repository Structure
 
 ```text
 .
-├── frontend/                  # Next.js + Tailwind CSS application (placeholder)
+├── frontend/                  # Next.js App Router + Tailwind CSS frontend
+│   ├── app/                   # Routes: /, /dashboard, /extractor, /about, /login
+│   └── components/            # Reusable Navbar, Hero, Card, Footer components
 ├── backend/                   # Node.js (Express) + MongoDB + Gemini API (placeholder)
 ├── docs/
-│   └── W1_FS_TBI-26201563.pdf # Ready-to-submit Week 1 PDF
-├── PROJECT_BRIEF.md           # 200-word Project Brief for PoC approval
+│   ├── wireframes/            # 6 lo-fi grayscale wireframes (SVG + PDF)
+│   ├── screenshots/           # Desktop, mobile, and dashboard app screenshots
+│   ├── W1_FS_TBI-26201563.pdf # Week 1 Submission Pack
+│   └── W2_FS_TBI-26201563.pdf # Week 2 Submission Pack
+├── PROJECT_BRIEF.md           # Approved 200-word Project Brief
 ├── .gitignore
 ├── LICENSE
 └── README.md
 ```
 
-## Week 1 Checklist
+## Progress Checklist
 
+### Week 1 — Orientation & Project Setup
 - [x] Dev environment verified (VS Code, Node.js, Git, AI coding assistant)
 - [x] Project area and app idea locked (`Inbox2Action`)
-- [x] 200-word Project Brief finalized (`PROJECT_BRIEF.md`)
-- [x] Folder structure initialized (`/frontend`, `/backend`) with `.gitignore` and `README.md`
-- [x] GitHub repository pushed (`yatharth-20/inbox2action`)
+- [x] 200-word Project Brief finalized (`PROJECT_BRIEF.md`) & PoC approved
+- [x] GitHub repository initialized and pushed (`yatharth-20/inbox2action`)
 - [x] Vercel connected & GitHub Student Developer Pack active
-- [x] Week 1 Submission Pack generated (`docs/W1_FS_TBI-26201563.pdf`)
-- [ ] PoC approval on Project Brief
+
+### Week 2 — Frontend Foundations
+- [x] 6 lo-fi grayscale wireframes designed (Home, Dashboard, Detail View, Login/Signup, AI Extractor, Settings)
+- [x] Next.js App Router + Tailwind CSS bootstrapped in `/frontend`
+- [x] 4 reusable components built in `/frontend/components` (`Navbar`, `Hero`, `Card`, `Footer`)
+- [x] Home page + 4 App Router pages (`/dashboard`, `/extractor`, `/about`, `/login`) implemented
+- [x] Desktop, mobile, and Dashboard screenshots captured and verified
+- [x] Week 2 Submission Pack generated (`docs/W2_FS_TBI-26201563.pdf`)

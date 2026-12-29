@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  
+  <style>
+    .bg { fill: #ffffff; }
+    .frame { fill: #ffffff; stroke: #9ca3af; stroke-width: 1.5; }
+    .nav { fill: #f3f4f6; stroke: #d1d5db; stroke-width: 1; }
+    .box { fill: #e5e7eb; stroke: #9ca3af; stroke-width: 1.2; }
+    .box-light { fill: #f9fafb; stroke: #d1d5db; stroke-width: 1.2; }
+    .btn { fill: #374151; }
+    .btn-outline { fill: #ffffff; stroke: #6b7280; stroke-width: 1.2; }
+    .pill { fill: #d1d5db; }
+    .line { stroke: #d1d5db; stroke-width: 1.2; }
+    .cross { stroke: #9ca3af; stroke-width: 1; }
+    .title { font-family: Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+    .h2 { font-family: Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1f2937; }
+    .txt { font-family: Arial, sans-serif; font-size: 10.5px; fill: #4b5563; }
+    .muted { font-family: Arial, sans-serif; font-size: 9.5px; fill: #6b7280; }
+    .btn-txt { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #ffffff; }
+    .label { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #374151; }
+  </style>
+
+  <rect x="0" y="0" width="600" height="400" class="frame"/>
+  
+  <rect x="0" y="0" width="600" height="44" class="nav"/>
+  <rect x="20" y="12" width="20" height="20" rx="3" class="btn"/>
+  <text x="48" y="26" class="h2">Inbox2Action</text>
+  <text x="220" y="26" class="label">Home</text>
+  <text x="292" y="26" class="muted">Dashboard</text>
+  <text x="364" y="26" class="muted">AI Extractor</text>
+  <text x="436" y="26" class="muted">About</text>
+  <rect x="520" y="11" width="60" height="22" rx="4" class="btn-outline"/>
+  <text x="534" y="25" class="muted">Sign In</text>
+  <!-- Hero -->
+  <rect x="20" y="56" width="560" height="122" rx="6" class="box-light"/>
+  <rect x="36" y="70" width="120" height="14" rx="7" class="pill"/>
+  <text x="36" y="104" class="title">Campus Notice &amp; Deadline Organizer</text>
+  <text x="36" y="122" class="txt">Paste WhatsApp messages, emails, or PDFs into one timeline.</text>
+  <rect x="36" y="138" width="96" height="26" rx="4" class="btn"/>
+  <text x="51" y="154" class="btn-txt">Open Dashboard</text>
+  <rect x="142" y="138" width="92" height="26" rx="4" class="btn-outline"/>
+  <text x="155" y="154" class="muted">Try AI Extractor</text>
+  <!-- Hero Right Placeholder -->
+  <rect x="380" y="70" width="184" height="94" rx="5" class="box"/>
+  <line x1="380" y1="70" x2="564" y2="164" class="cross"/>
+  <line x1="564" y1="70" x2="380" y2="164" class="cross"/>
+  <text x="424" y="121" class="label">Task Preview Card</text>
+  <!-- 4 Feature Cards -->
+  <text x="20" y="200" class="h2">Core Features</text>
+  <rect x="20" y="210" width="130" height="144" rx="5" class="box-light"/>
+  <rect x="30" y="220" width="110" height="46" rx="3" class="box"/>
+  <text x="30" y="284" class="label">Quick Notice Input</text>
+  <text x="30" y="300" class="muted">Paste text or PDF</text>
+  <rect x="163" y="210" width="130" height="144" rx="5" class="box-light"/>
+  <rect x="173" y="220" width="110" height="46" rx="3" class="box"/>
+  <text x="173" y="284" class="label">Role-Based Feeds</text>
+  <text x="173" y="300" class="muted">Student &amp; Club roles</text>
+  <rect x="306" y="210" width="130" height="144" rx="5" class="box-light"/>
+  <rect x="316" y="220" width="110" height="46" rx="3" class="box"/>
+  <text x="316" y="284" class="label">Deadline Timeline</text>
+  <text x="316" y="300" class="muted">List + calendar view</text>
+  <rect x="449" y="210" width="131" height="144" rx="5" class="box-light"/>
+  <rect x="459" y="220" width="111" height="46" rx="3" class="box"/>
+  <text x="459" y="284" class="label">Calendar Sync (.ics)</text>
+  <text x="459" y="300" class="muted">One-click export</text>
+  
+  <rect x="0" y="370" width="600" height="30" class="nav"/>
+  <text x="20" y="389" class="muted">Inbox2Action © 2026 | Links | GitHub | Email</text>
+  
+
+</svg>

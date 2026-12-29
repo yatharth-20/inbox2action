@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  
+  <style>
+    .bg { fill: #ffffff; }
+    .frame { fill: #ffffff; stroke: #9ca3af; stroke-width: 1.5; }
+    .nav { fill: #f3f4f6; stroke: #d1d5db; stroke-width: 1; }
+    .box { fill: #e5e7eb; stroke: #9ca3af; stroke-width: 1.2; }
+    .box-light { fill: #f9fafb; stroke: #d1d5db; stroke-width: 1.2; }
+    .btn { fill: #374151; }
+    .btn-outline { fill: #ffffff; stroke: #6b7280; stroke-width: 1.2; }
+    .pill { fill: #d1d5db; }
+    .line { stroke: #d1d5db; stroke-width: 1.2; }
+    .cross { stroke: #9ca3af; stroke-width: 1; }
+    .title { font-family: Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+    .h2 { font-family: Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1f2937; }
+    .txt { font-family: Arial, sans-serif; font-size: 10.5px; fill: #4b5563; }
+    .muted { font-family: Arial, sans-serif; font-size: 9.5px; fill: #6b7280; }
+    .btn-txt { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #ffffff; }
+    .label { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #374151; }
+  </style>
+
+  <rect x="0" y="0" width="600" height="400" class="frame"/>
+  
+  <rect x="0" y="0" width="600" height="44" class="nav"/>
+  <rect x="20" y="12" width="20" height="20" rx="3" class="btn"/>
+  <text x="48" y="26" class="h2">Inbox2Action</text>
+  <text x="220" y="26" class="muted">Home</text>
+  <text x="292" y="26" class="muted">Dashboard</text>
+  <text x="364" y="26" class="muted">AI Extractor</text>
+  <text x="436" y="26" class="muted">About</text>
+  <rect x="520" y="11" width="60" height="22" rx="4" class="btn-outline"/>
+  <text x="534" y="25" class="muted">Sign In</text>
+  <text x="20" y="72" class="title">Account &amp; Notification Settings</text>
+  <rect x="20" y="88" width="560" height="114" rx="6" class="box-light"/>
+  <text x="36" y="110" class="h2">Profile Information</text>
+  <text x="36" y="132" class="label">Full Name</text>
+  <rect x="36" y="138" width="244" height="26" rx="4" class="btn-outline"/>
+  <text x="46" y="155" class="muted">Yatharth Verma</text>
+  <text x="304" y="132" class="label">Role</text>
+  <rect x="304" y="138" width="256" height="26" rx="4" class="box"/>
+  <text x="316" y="155" class="muted">Student (GEU · B.Tech CSE)</text>
+  <text x="36" y="184" class="muted">Email: vermayath2023@gmail.com</text>
+
+  <rect x="20" y="214" width="560" height="136" rx="6" class="box-light"/>
+  <text x="36" y="238" class="h2">Preferences &amp; Calendar Defaults</text>
+  <rect x="36" y="252" width="14" height="14" class="btn"/>
+  <text x="58" y="263" class="txt">Default reminder alert 24 hours before deadline</text>
+  <rect x="36" y="276" width="14" height="14" class="btn"/>
+  <text x="58" y="287" class="txt">Include checklist items in .ics calendar export notes</text>
+  <rect x="36" y="308" width="120" height="26" rx="4" class="btn"/>
+  <text x="56" y="325" class="btn-txt">Save Changes</text>
+  
+  <rect x="0" y="370" width="600" height="30" class="nav"/>
+  <text x="20" y="389" class="muted">Inbox2Action © 2026 | Links | GitHub | Email</text>
+  
+
+</svg>

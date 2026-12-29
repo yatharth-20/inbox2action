@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  
+  <style>
+    .bg { fill: #ffffff; }
+    .frame { fill: #ffffff; stroke: #9ca3af; stroke-width: 1.5; }
+    .nav { fill: #f3f4f6; stroke: #d1d5db; stroke-width: 1; }
+    .box { fill: #e5e7eb; stroke: #9ca3af; stroke-width: 1.2; }
+    .box-light { fill: #f9fafb; stroke: #d1d5db; stroke-width: 1.2; }
+    .btn { fill: #374151; }
+    .btn-outline { fill: #ffffff; stroke: #6b7280; stroke-width: 1.2; }
+    .pill { fill: #d1d5db; }
+    .line { stroke: #d1d5db; stroke-width: 1.2; }
+    .cross { stroke: #9ca3af; stroke-width: 1; }
+    .title { font-family: Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+    .h2 { font-family: Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1f2937; }
+    .txt { font-family: Arial, sans-serif; font-size: 10.5px; fill: #4b5563; }
+    .muted { font-family: Arial, sans-serif; font-size: 9.5px; fill: #6b7280; }
+    .btn-txt { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #ffffff; }
+    .label { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #374151; }
+  </style>
+
+  <rect x="0" y="0" width="600" height="400" class="frame"/>
+  
+  <rect x="0" y="0" width="600" height="44" class="nav"/>
+  <rect x="20" y="12" width="20" height="20" rx="3" class="btn"/>
+  <text x="48" y="26" class="h2">Inbox2Action</text>
+  <text x="220" y="26" class="muted">Home</text>
+  <text x="292" y="26" class="muted">Dashboard</text>
+  <text x="364" y="26" class="muted">AI Extractor</text>
+  <text x="436" y="26" class="muted">About</text>
+  <rect x="520" y="11" width="60" height="22" rx="4" class="btn-outline"/>
+  <text x="534" y="25" class="muted">Sign In</text>
+  <rect x="165" y="72" width="270" height="272" rx="8" class="box-light"/>
+  <text x="235" y="102" class="title">Sign In / Sign Up</text>
+  <rect x="190" y="116" width="105" height="24" rx="4" class="btn"/>
+  <text x="224" y="131" class="btn-txt">Login</text>
+  <rect x="305" y="116" width="105" height="24" rx="4" class="btn-outline"/>
+  <text x="336" y="131" class="muted">Register</text>
+
+  <text x="190" y="160" class="label">University Email</text>
+  <rect x="190" y="166" width="220" height="28" rx="4" class="btn-outline"/>
+  <text x="200" y="184" class="muted">student@geu.ac.in</text>
+
+  <text x="190" y="212" class="label">Password</text>
+  <rect x="190" y="218" width="220" height="28" rx="4" class="btn-outline"/>
+  <text x="200" y="236" class="muted">••••••••••••</text>
+
+  <text x="190" y="262" class="label">Account Role (Signup)</text>
+  <rect x="190" y="268" width="105" height="22" rx="4" class="box"/>
+  <text x="220" y="282" class="muted">Student</text>
+  <rect x="305" y="268" width="105" height="22" rx="4" class="btn-outline"/>
+  <text x="320" y="282" class="muted">Club Coordinator</text>
+
+  <rect x="190" y="304" width="220" height="28" rx="4" class="btn"/>
+  <text x="274" y="322" class="btn-txt">Continue</text>
+  
+  <rect x="0" y="370" width="600" height="30" class="nav"/>
+  <text x="20" y="389" class="muted">Inbox2Action © 2026 | Links | GitHub | Email</text>
+  
+
+</svg>

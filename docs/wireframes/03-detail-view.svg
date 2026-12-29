@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  
+  <style>
+    .bg { fill: #ffffff; }
+    .frame { fill: #ffffff; stroke: #9ca3af; stroke-width: 1.5; }
+    .nav { fill: #f3f4f6; stroke: #d1d5db; stroke-width: 1; }
+    .box { fill: #e5e7eb; stroke: #9ca3af; stroke-width: 1.2; }
+    .box-light { fill: #f9fafb; stroke: #d1d5db; stroke-width: 1.2; }
+    .btn { fill: #374151; }
+    .btn-outline { fill: #ffffff; stroke: #6b7280; stroke-width: 1.2; }
+    .pill { fill: #d1d5db; }
+    .line { stroke: #d1d5db; stroke-width: 1.2; }
+    .cross { stroke: #9ca3af; stroke-width: 1; }
+    .title { font-family: Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+    .h2 { font-family: Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1f2937; }
+    .txt { font-family: Arial, sans-serif; font-size: 10.5px; fill: #4b5563; }
+    .muted { font-family: Arial, sans-serif; font-size: 9.5px; fill: #6b7280; }
+    .btn-txt { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #ffffff; }
+    .label { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #374151; }
+  </style>
+
+  <rect x="0" y="0" width="600" height="400" class="frame"/>
+  
+  <rect x="0" y="0" width="600" height="44" class="nav"/>
+  <rect x="20" y="12" width="20" height="20" rx="3" class="btn"/>
+  <text x="48" y="26" class="h2">Inbox2Action</text>
+  <text x="220" y="26" class="muted">Home</text>
+  <text x="292" y="26" class="label">Dashboard</text>
+  <text x="364" y="26" class="muted">AI Extractor</text>
+  <text x="436" y="26" class="muted">About</text>
+  <rect x="520" y="11" width="60" height="22" rx="4" class="btn-outline"/>
+  <text x="534" y="25" class="muted">Sign In</text>
+  <text x="20" y="68" class="muted">&lt; Back to Dashboard</text>
+  <rect x="20" y="78" width="360" height="276" rx="6" class="box-light"/>
+  <rect x="34" y="92" width="74" height="16" rx="8" class="pill"/>
+  <text x="45" y="103" class="muted">Exams · High</text>
+  <text x="34" y="128" class="title">End-Semester Exam Form</text>
+  <text x="34" y="148" class="txt">Due: 15 Jan 2027, 5:00 PM · Venue: Admin Block / ERP</text>
+  <line x1="34" y1="162" x2="366" y2="162" class="line"/>
+  <text x="34" y="182" class="h2">Requirement Checklist</text>
+  <rect x="34" y="194" width="12" height="12" class="btn-outline"/>
+  <text x="54" y="204" class="txt">Carry University ID Card</text>
+  <rect x="34" y="216" width="12" height="12" class="btn-outline"/>
+  <text x="54" y="226" class="txt">Download No-Dues &amp; Fee Receipt</text>
+  <rect x="34" y="238" width="12" height="12" class="btn-outline"/>
+  <text x="54" y="248" class="txt">Submit form on GEU ERP Portal link</text>
+  <rect x="34" y="270" width="110" height="26" rx="4" class="btn"/>
+  <text x="50" y="286" class="btn-txt">Download .ics</text>
+  <rect x="154" y="270" width="90" height="26" rx="4" class="btn-outline"/>
+  <text x="172" y="286" class="muted">Edit Task</text>
+
+  <!-- Right Original Notice Panel -->
+  <rect x="394" y="78" width="186" height="276" rx="6" class="box-light"/>
+  <text x="408" y="102" class="h2">Original Notice</text>
+  <rect x="408" y="114" width="158" height="120" rx="4" class="box"/>
+  <text x="422" y="140" class="muted">Raw WhatsApp / Email</text>
+  <text x="422" y="156" class="muted">or PDF Circular Text</text>
+  <text x="422" y="172" class="muted">Snippet Preview...</text>
+  <text x="408" y="254" class="label">Status</text>
+  <rect x="408" y="264" width="158" height="26" rx="4" class="btn-outline"/>
+  <text x="420" y="280" class="muted">Pending / In Progress / Done</text>
+  <text x="408" y="314" class="label">Attached Portal Link</text>
+  <text x="408" y="330" class="muted">https://erp.geu.ac.in/...</text>
+  
+  <rect x="0" y="370" width="600" height="30" class="nav"/>
+  <text x="20" y="389" class="muted">Inbox2Action © 2026 | Links | GitHub | Email</text>
+  
+
+</svg>

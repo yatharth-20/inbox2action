@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  
+  <style>
+    .bg { fill: #ffffff; }
+    .frame { fill: #ffffff; stroke: #9ca3af; stroke-width: 1.5; }
+    .nav { fill: #f3f4f6; stroke: #d1d5db; stroke-width: 1; }
+    .box { fill: #e5e7eb; stroke: #9ca3af; stroke-width: 1.2; }
+    .box-light { fill: #f9fafb; stroke: #d1d5db; stroke-width: 1.2; }
+    .btn { fill: #374151; }
+    .btn-outline { fill: #ffffff; stroke: #6b7280; stroke-width: 1.2; }
+    .pill { fill: #d1d5db; }
+    .line { stroke: #d1d5db; stroke-width: 1.2; }
+    .cross { stroke: #9ca3af; stroke-width: 1; }
+    .title { font-family: Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+    .h2 { font-family: Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1f2937; }
+    .txt { font-family: Arial, sans-serif; font-size: 10.5px; fill: #4b5563; }
+    .muted { font-family: Arial, sans-serif; font-size: 9.5px; fill: #6b7280; }
+    .btn-txt { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #ffffff; }
+    .label { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #374151; }
+  </style>
+
+  <rect x="0" y="0" width="600" height="400" class="frame"/>
+  
+  <rect x="0" y="0" width="600" height="44" class="nav"/>
+  <rect x="20" y="12" width="20" height="20" rx="3" class="btn"/>
+  <text x="48" y="26" class="h2">Inbox2Action</text>
+  <text x="220" y="26" class="muted">Home</text>
+  <text x="292" y="26" class="muted">Dashboard</text>
+  <text x="364" y="26" class="label">AI Extractor</text>
+  <text x="436" y="26" class="muted">About</text>
+  <rect x="520" y="11" width="60" height="22" rx="4" class="btn-outline"/>
+  <text x="534" y="25" class="muted">Sign In</text>
+  <text x="20" y="72" class="title">AI Notice Extractor (Gemini API)</text>
+  <!-- Left Input -->
+  <rect x="20" y="86" width="274" height="266" rx="6" class="box-light"/>
+  <text x="34" y="108" class="h2">1. Input Messy Notice</text>
+  <rect x="34" y="120" width="246" height="128" rx="4" class="btn-outline"/>
+  <text x="44" y="142" class="muted">Paste WhatsApp / Email text here...</text>
+  <rect x="34" y="258" width="246" height="36" rx="4" class="box"/>
+  <text x="72" y="280" class="muted">[ Upload PDF / Screenshot ]</text>
+  <rect x="34" y="306" width="246" height="30" rx="4" class="btn"/>
+  <text x="106" y="325" class="btn-txt">Extract with Gemini</text>
+
+  <!-- Right Structured Output -->
+  <rect x="306" y="86" width="274" height="266" rx="6" class="box-light"/>
+  <text x="320" y="108" class="h2">2. Editable Task Card</text>
+  <text x="320" y="130" class="label">Title</text>
+  <rect x="320" y="136" width="246" height="24" rx="3" class="btn-outline"/>
+  <text x="328" y="152" class="muted">Internship NOC Submission</text>
+  <text x="320" y="176" class="label">Date &amp; Time</text>
+  <rect x="320" y="182" width="246" height="24" rx="3" class="btn-outline"/>
+  <text x="328" y="198" class="muted">10 Jan 2027 · 4:00 PM</text>
+  <text x="320" y="222" class="label">Venue &amp; Checklist</text>
+  <rect x="320" y="228" width="246" height="66" rx="3" class="btn-outline"/>
+  <text x="328" y="246" class="muted">Admin Block Room 204</text>
+  <text x="328" y="264" class="muted">[ ] Carry printed NOC &amp; ID Card</text>
+  <rect x="320" y="306" width="246" height="30" rx="4" class="btn"/>
+  <text x="394" y="325" class="btn-txt">Save to Dashboard</text>
+  
+  <rect x="0" y="370" width="600" height="30" class="nav"/>
+  <text x="20" y="389" class="muted">Inbox2Action © 2026 | Links | GitHub | Email</text>
+  
+
+</svg>

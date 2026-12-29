@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  
+  <style>
+    .bg { fill: #ffffff; }
+    .frame { fill: #ffffff; stroke: #9ca3af; stroke-width: 1.5; }
+    .nav { fill: #f3f4f6; stroke: #d1d5db; stroke-width: 1; }
+    .box { fill: #e5e7eb; stroke: #9ca3af; stroke-width: 1.2; }
+    .box-light { fill: #f9fafb; stroke: #d1d5db; stroke-width: 1.2; }
+    .btn { fill: #374151; }
+    .btn-outline { fill: #ffffff; stroke: #6b7280; stroke-width: 1.2; }
+    .pill { fill: #d1d5db; }
+    .line { stroke: #d1d5db; stroke-width: 1.2; }
+    .cross { stroke: #9ca3af; stroke-width: 1; }
+    .title { font-family: Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+    .h2 { font-family: Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1f2937; }
+    .txt { font-family: Arial, sans-serif; font-size: 10.5px; fill: #4b5563; }
+    .muted { font-family: Arial, sans-serif; font-size: 9.5px; fill: #6b7280; }
+    .btn-txt { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #ffffff; }
+    .label { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #374151; }
+  </style>
+
+  <rect x="0" y="0" width="600" height="400" class="frame"/>
+  
+  <rect x="0" y="0" width="600" height="44" class="nav"/>
+  <rect x="20" y="12" width="20" height="20" rx="3" class="btn"/>
+  <text x="48" y="26" class="h2">Inbox2Action</text>
+  <text x="220" y="26" class="muted">Home</text>
+  <text x="292" y="26" class="label">Dashboard</text>
+  <text x="364" y="26" class="muted">AI Extractor</text>
+  <text x="436" y="26" class="muted">About</text>
+  <rect x="520" y="11" width="60" height="22" rx="4" class="btn-outline"/>
+  <text x="534" y="25" class="muted">Sign In</text>
+  <text x="20" y="72" class="title">Deadline Dashboard</text>
+  <rect x="370" y="56" width="52" height="22" rx="4" class="btn"/>
+  <text x="387" y="70" class="btn-txt">All</text>
+  <rect x="428" y="56" width="48" height="22" rx="4" class="btn-outline"/>
+  <text x="437" y="70" class="muted">Exams</text>
+  <rect x="482" y="56" width="44" height="22" rx="4" class="btn-outline"/>
+  <text x="493" y="70" class="muted">Fees</text>
+  <rect x="532" y="56" width="48" height="22" rx="4" class="btn-outline"/>
+  <text x="543" y="70" class="muted">Clubs</text>
+  <!-- Stats Row -->
+  <rect x="20" y="90" width="178" height="52" rx="5" class="box-light"/>
+  <text x="32" y="110" class="muted">Upcoming (7 days)</text>
+  <text x="32" y="130" class="title">4 Deadlines</text>
+  <rect x="211" y="90" width="178" height="52" rx="5" class="box-light"/>
+  <text x="223" y="110" class="muted">In Progress</text>
+  <text x="223" y="130" class="title">2 Tasks</text>
+  <rect x="402" y="90" width="178" height="52" rx="5" class="box-light"/>
+  <text x="414" y="110" class="muted">Completed</text>
+  <text x="414" y="130" class="title">6 Tasks</text>
+  <!-- Timeline List -->
+  <text x="20" y="166" class="h2">Chronological Timeline</text>
+  <rect x="20" y="176" width="560" height="52" rx="5" class="box-light"/>
+  <rect x="32" y="188" width="56" height="16" rx="8" class="pill"/>
+  <text x="42" y="199" class="muted">Exams</text>
+  <text x="102" y="199" class="label">End-Semester Exam Form Submission</text>
+  <text x="102" y="216" class="muted">Due: 15 Jan 2027 · 5:00 PM | Status: Pending</text>
+  <rect x="492" y="190" width="74" height="22" rx="4" class="btn-outline"/>
+  <text x="504" y="204" class="muted">Export .ics</text>
+
+  <rect x="20" y="238" width="560" height="52" rx="5" class="box-light"/>
+  <rect x="32" y="250" width="56" height="16" rx="8" class="pill"/>
+  <text x="46" y="261" class="muted">Fees</text>
+  <text x="102" y="261" class="label">Semester Tuition &amp; Hostel Fee Window</text>
+  <text x="102" y="278" class="muted">Due: 22 Jan 2027 · 11:59 PM | Status: In Progress</text>
+  <rect x="492" y="252" width="74" height="22" rx="4" class="btn-outline"/>
+  <text x="504" y="266" class="muted">Export .ics</text>
+
+  <rect x="20" y="300" width="560" height="52" rx="5" class="box-light"/>
+  <rect x="32" y="312" width="56" height="16" rx="8" class="pill"/>
+  <text x="45" y="323" class="muted">Clubs</text>
+  <text x="102" y="323" class="label">Campus Developer Club Workshop RSVP</text>
+  <text x="102" y="340" class="muted">Due: 28 Jan 2027 · 6:00 PM | Verified Coordinator Notice</text>
+  <rect x="492" y="314" width="74" height="22" rx="4" class="btn-outline"/>
+  <text x="504" y="328" class="muted">Export .ics</text>
+  
+  <rect x="0" y="370" width="600" height="30" class="nav"/>
+  <text x="20" y="389" class="muted">Inbox2Action © 2026 | Links | GitHub | Email</text>
+  
+
+</svg>

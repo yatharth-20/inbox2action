@@ -2,12 +2,12 @@ import Link from "next/link";
 import { ArrowRight, Sparkles, CalendarClock, CheckCircle2 } from "lucide-react";
 
 export default function Hero({
-  badge = "Campus & Community Services · AI-Powered",
-  headline = "Turn Scattered Campus Notices Into One Clean Deadline Timeline",
-  subheadline = "Paste messy WhatsApp forwards, college emails, or PDF circulars. Inbox2Action extracts exact dates, venues, links, and checklists into an organized schedule for students and club coordinators.",
-  ctaLabel = "Open Dashboard",
+  badge = "Campus and community services",
+  headline = "Every campus deadline, finally in one place",
+  subheadline = "Drop in a WhatsApp forward, an email or a PDF circular and Inbox2Action pulls out the date, venue, links and to-do items, so nothing slips past you.",
+  ctaLabel = "View dashboard",
   ctaHref = "/dashboard",
-  secondaryLabel = "Try AI Extractor",
+  secondaryLabel = "Try the extractor",
   secondaryHref = "/extractor",
 }) {
   return (
@@ -51,20 +51,20 @@ export default function Hero({
           <div className="rounded-2xl border border-white/15 bg-white/10 p-5 shadow-xl backdrop-blur">
             <div className="flex items-center justify-between border-b border-white/15 pb-3">
               <span className="text-xs font-semibold uppercase tracking-wider text-blue-200">
-                Extracted Task Preview
+                Sample extracted task
               </span>
               <span className="rounded-full bg-amber-400/20 px-2.5 py-0.5 text-xs font-semibold text-amber-200">
-                Due in 3 days
+                3 days left
               </span>
             </div>
 
             <div className="mt-4 space-y-3">
               <div>
                 <h2 className="text-base font-bold text-white">
-                  End-Semester Exam Form Submission
+                  Exam form submission
                 </h2>
                 <p className="mt-1 text-xs text-blue-100/90">
-                  Source: College Examination Cell PDF Circular
+                  From: examination cell circular (PDF)
                 </p>
               </div>
 
@@ -74,18 +74,18 @@ export default function Hero({
                   15 Jan 2027 · 5:00 PM
                 </span>
                 <span className="rounded-md bg-white/15 px-2.5 py-1 text-blue-50">
-                  Category: Exams
+                  Exams
                 </span>
               </div>
 
               <ul className="space-y-1.5 pt-1 text-xs text-blue-100">
                 <li className="flex items-center gap-2">
                   <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-lime-300" />
-                  <span>Carry university ID card &amp; fee receipt</span>
+                  <span>Bring ID card and fee receipt</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-lime-300" />
-                  <span>Submit form on GEU ERP Student Portal</span>
+                  <span>Submit the form on the student portal</span>
                 </li>
               </ul>
             </div>

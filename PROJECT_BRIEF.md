@@ -4,17 +4,17 @@
 
 **Project Area:** Campus and community services
 
-**One-Line Pitch:** Inbox2Action turns scattered college WhatsApp messages, emails, and PDF circulars into a clean, role-based campus deadline organizer.
+**One-Line Pitch:** Inbox2Action gathers the deadlines buried in college chats, emails and circulars and lays them out as one simple, role-aware schedule.
 
-**Target User:** Undergraduate students and student club coordinators at universities who juggle exam schedules, fee deadlines, internship forms, and club events across busy chat groups, email threads, and long PDF circulars, frequently missing critical dates.
+**Target User:** Undergraduate students and club coordinators who miss exam dates, fee windows, internship forms and event announcements because the details are scattered across WhatsApp groups, inboxes and long PDF notices.
 
 **Core Features:**
-- **Quick Notice Input:** Paste raw text or upload college PDF circulars and screenshots for instant parsing.
-- **Role-Based Accounts:** Students manage personal schedules while club coordinators publish verified campus announcements.
-- **Deadline Timeline:** View upcoming dates in a chronological list and calendar, filtered by exams, fees, or clubs.
-- **Priority & Checklists:** Track task status with countdown badges, portal links, room numbers, and document checklists.
-- **Calendar Sync (.ics):** Export any deadline to Google or Apple Calendar in one click.
+- **Notice Capture:** Paste a message or upload a circular or screenshot.
+- **Student and Coordinator Roles:** Students keep a private schedule, while coordinators post verified announcements for their club or department.
+- **Timeline View:** Upcoming dates sorted by time, with filters for exams, fees and clubs.
+- **Status and Checklists:** Mark tasks pending, in progress or done, see days remaining, and tick off documents, links and venue details.
+- **Calendar Export:** Download any deadline as an .ics file for Google or Apple Calendar.
 
-**AI Feature:** Automated Notice Extractor powered by the Google Gemini API, chosen for its generous free tier and reliable structured JSON extraction from messy text, PDFs, and screenshots into editable task cards.
+**AI Feature:** A notice reader built on the Google Gemini API, chosen for its free tier and reliable structured output, that turns messy text, PDFs and images into an editable task card with date, time, venue, links and next steps.
 
-**Tech Stack:** Frontend: Next.js (React); Styling: Tailwind CSS; Backend: Node.js (Express); Database: MongoDB (Atlas); Auth: JWT with role-based access; Deployment: Vercel (frontend) + Render (backend).
+**Tech Stack:** Next.js (React) with Tailwind CSS on the frontend; Node.js with Express and MongoDB Atlas on the backend; JWT authentication with role checks; deployed on Vercel and Render.

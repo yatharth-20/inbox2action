@@ -1,28 +1,27 @@
-# Frontend — Inbox2Action
+# Frontend
 
-Next.js (App Router) + Tailwind CSS frontend for **Inbox2Action**.
+Next.js (App Router) and Tailwind CSS interface for Inbox2Action.
 
-## Core Components (`components/`)
+## Shared components (`components/`)
 
-- `Navbar.jsx` — Brand logo, 4 navigation links (`Home`, `Dashboard`, `AI Extractor`, `About`), `Sign In` action, and responsive mobile drawer.
-- `Hero.jsx` — Headline, subheadline, primary & secondary CTAs, and an extracted task preview card.
-- `Card.jsx` — Reusable card component accepting `title`, `description`, `image`, `badge`, `meta`, `actionLabel`, and `actionHref`.
-- `Footer.jsx` — Navigation links, copyright, and GitHub / Email / Web icons.
+| Component | Purpose |
+| --- | --- |
+| `Navbar.jsx` | Logo, four page links, sign-in button, collapsible mobile menu |
+| `Hero.jsx` | Landing banner with headline, two buttons and a sample extracted task |
+| `Card.jsx` | Generic card taking `title`, `description`, `image`, `badge`, `meta`, `actionLabel`, `actionHref` |
+| `Footer.jsx` | Page links, copyright line and GitHub / email / info icons |
 
-## App Router Pages (`app/`)
+## Routes (`app/`)
 
-- `/` — Home page composing `Navbar`, `Hero`, `Card` grids, and `Footer`
-- `/dashboard` — Deadline Dashboard & category filter shell
-- `/extractor` — AI Notice Extractor shell (Google Gemini API integration planned)
-- `/about` — Project overview & tech stack roadmap
-- `/login` — Sign In route shell (JWT role-based auth planned)
+- `/` — home page
+- `/dashboard` — deadline list with category filter pills
+- `/extractor` — placeholder for the Gemini-powered notice reader
+- `/about` — project summary and roadmap
+- `/login` — sign-in screen shell
 
-## Running Locally
+## Run locally
 
 ```bash
-cd frontend
 npm install
 npm run dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.

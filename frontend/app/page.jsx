@@ -3,39 +3,39 @@ import Card from "../components/Card";
 
 const coreFeatures = [
   {
-    badge: "AI Extraction",
+    badge: "AI reader",
     meta: "Gemini API",
-    title: "Quick Notice Input",
+    title: "Capture any notice",
     description:
-      "Paste messy WhatsApp messages, forwarded emails, or upload college PDF circulars and screenshots to automatically extract dates, venues, and links.",
-    actionLabel: "Open AI Extractor",
+      "Paste a chat message or email, or upload a circular or screenshot, and the key details are pulled out for you.",
+    actionLabel: "Open extractor",
     actionHref: "/extractor",
   },
   {
-    badge: "Role-Based",
-    meta: "Student · Coordinator",
-    title: "Verified Campus Updates",
+    badge: "Two roles",
+    meta: "Student / Coordinator",
+    title: "Private and shared schedules",
     description:
-      "Students manage personal academic timelines while club coordinators publish verified campus announcements directly to student feeds.",
-    actionLabel: "View Dashboard",
+      "Students keep their own timeline, and coordinators publish verified announcements for their club or department.",
+    actionLabel: "See dashboard",
     actionHref: "/dashboard",
   },
   {
-    badge: "Organization",
-    meta: "Filters & Badges",
-    title: "Deadline Timeline & Checklists",
+    badge: "Stay organised",
+    meta: "Filters",
+    title: "Timeline with checklists",
     description:
-      "Track exams, fee deadlines, internship forms, and club events in chronological order with countdown badges and checkable document lists.",
-    actionLabel: "Explore Timeline",
+      "Exams, fees, forms and events appear in date order, each with a countdown and a tick-off list of what to bring.",
+    actionLabel: "Browse timeline",
     actionHref: "/dashboard",
   },
   {
-    badge: "Calendar Sync",
-    meta: ".ics Export",
-    title: "One-Click Calendar Export",
+    badge: "Calendar",
+    meta: ".ics file",
+    title: "Add to your calendar",
     description:
-      "Download any campus deadline as a standard .ics calendar invite and add it straight to Google Calendar or Apple Calendar in seconds.",
-    actionLabel: "Learn More",
+      "Export any deadline as an .ics file and open it in Google Calendar or Apple Calendar.",
+    actionLabel: "Read more",
     actionHref: "/about",
   },
 ];
@@ -43,29 +43,29 @@ const coreFeatures = [
 const sampleNotices = [
   {
     badge: "Exams",
-    meta: "Due 15 Jan 2027",
-    title: "End-Semester Examination Form",
+    meta: "15 Jan 2027",
+    title: "Semester exam form",
     description:
-      "Submit your semester exam form via the GEU ERP portal with no-dues clearance and fee receipt before 5:00 PM.",
-    actionLabel: "Track in Dashboard",
+      "Fill in the exam form on the student portal. Keep your no-dues slip and fee receipt ready before 5:00 PM.",
+    actionLabel: "Track it",
     actionHref: "/dashboard",
   },
   {
     badge: "Internship",
-    meta: "Due 03 Jan 2027",
-    title: "TBI-GEU Week 2 Frontend Submission",
+    meta: "3 Jan 2027",
+    title: "Week 2 internship submission",
     description:
-      "Upload W2_FS_TBI-26201563.pdf with Figma wireframes, running Next.js skeleton screenshots, and GitHub commit history.",
-    actionLabel: "Track in Dashboard",
+      "Upload the Week 2 PDF with wireframes, app screenshots and the GitHub commit history on the submission form.",
+    actionLabel: "Track it",
     actionHref: "/dashboard",
   },
   {
     badge: "Clubs",
-    meta: "Due 20 Jan 2027",
-    title: "IEEE Student Branch Hackathon Registration",
+    meta: "20 Jan 2027",
+    title: "Hackathon team registration",
     description:
-      "Register teams of up to 4 members with college ID cards and problem statement preferences before the registration portal closes.",
-    actionLabel: "Track in Dashboard",
+      "Register a team of up to four with college ID cards and a problem statement choice before registrations close.",
+    actionLabel: "Track it",
     actionHref: "/dashboard",
   },
 ];
@@ -75,19 +75,18 @@ export default function HomePage() {
     <>
       <Hero />
 
-      {/* Core Features Grid */}
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="mb-8 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-blue-800">
-              Core Capabilities
+              What it does
             </p>
             <h2 className="mt-1 text-2xl font-extrabold tracking-tight text-slate-900">
-              Everything You Need to Never Miss a Campus Deadline
+              Built so you stop missing dates
             </h2>
           </div>
           <p className="text-sm text-slate-600">
-            Built for undergraduate students &amp; club coordinators
+            For undergraduates and club coordinators
           </p>
         </div>
 
@@ -98,15 +97,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Upcoming Sample Deadlines */}
       <section className="border-t border-slate-200 bg-slate-100/70">
         <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
           <div className="mb-8">
             <p className="text-xs font-bold uppercase tracking-wider text-blue-800">
-              Preview Timeline
+              Preview
             </p>
             <h2 className="mt-1 text-2xl font-extrabold tracking-tight text-slate-900">
-              Sample Extracted Campus Notices
+              Example deadlines
             </h2>
           </div>
 

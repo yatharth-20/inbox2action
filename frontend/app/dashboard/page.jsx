@@ -2,30 +2,30 @@ import Card from "../../components/Card";
 
 const upcomingDeadlines = [
   {
-    badge: "Exams · High Priority",
-    meta: "15 Jan 2027 · 5:00 PM",
-    title: "End-Semester Exam Form Submission",
+    badge: "Exams · High",
+    meta: "15 Jan 2027, 5:00 PM",
+    title: "Semester exam form",
     description:
-      "Status: Pending. Checklist: University ID card, fee receipt, and ERP portal confirmation slip.",
-    actionLabel: "Export .ics (Week 4)",
+      "Pending. Bring your ID card and fee receipt, and keep the portal confirmation slip.",
+    actionLabel: "Calendar export (Week 4)",
     actionHref: "/dashboard",
   },
   {
-    badge: "Fees · Medium Priority",
-    meta: "22 Jan 2027 · 11:59 PM",
-    title: "Hostel & Semester Tuition Fee Window",
+    badge: "Fees · Medium",
+    meta: "22 Jan 2027, 11:59 PM",
+    title: "Tuition and hostel fee window",
     description:
-      "Status: In Progress. Checklist: Verify scholarship adjustment and download transaction receipt.",
-    actionLabel: "Export .ics (Week 4)",
+      "In progress. Confirm the scholarship adjustment and save the payment receipt.",
+    actionLabel: "Calendar export (Week 4)",
     actionHref: "/dashboard",
   },
   {
-    badge: "Clubs · Verified Notice",
-    meta: "28 Jan 2027 · 6:00 PM",
-    title: "Campus Developer Club Workshop RSVP",
+    badge: "Clubs · Verified",
+    meta: "28 Jan 2027, 6:00 PM",
+    title: "Developer club workshop",
     description:
-      "Status: Done. Published by Club Coordinator — Auditorium Block B, bring laptop with Git installed.",
-    actionLabel: "Export .ics (Week 4)",
+      "Done. Posted by the club coordinator: Auditorium Block B, laptop with Git installed.",
+    actionLabel: "Calendar export (Week 4)",
     actionHref: "/dashboard",
   },
 ];
@@ -36,13 +36,13 @@ export default function DashboardPage() {
       <div className="mb-8 flex flex-col gap-4 border-b border-slate-200 pb-6 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <span className="inline-block rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-900">
-            Student &amp; Coordinator Workspace
+            Student and coordinator view
           </span>
           <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900">
-            Deadline Dashboard
+            Deadlines
           </h1>
           <p className="mt-2 max-w-2xl text-sm text-slate-600">
-            View all upcoming exams, fee deadlines, internship forms, and club announcements in one chronological timeline. Interactive filters, database sync, and role-based posting will be connected in Weeks 3–6.
+            Everything due soon, in date order. These are sample entries for now; working filters, saved data and coordinator posting arrive in Weeks 3 to 6.
           </p>
         </div>
         <div className="flex flex-wrap gap-2 text-xs font-semibold">

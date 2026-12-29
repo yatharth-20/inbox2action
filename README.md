@@ -1,43 +1,44 @@
 # Inbox2Action
 
-> Inbox2Action turns scattered college WhatsApp messages, emails, and PDF circulars into a clean, role-based campus deadline organizer.
+> One schedule for every deadline hiding in your college WhatsApp groups, emails and PDF circulars.
 
 **Program:** TBI-GEU Winter Internship Program 2026–27 (AI-Assisted Full Stack Web Development)  
 **Intern:** Yatharth Verma (`TBI-26201563`)  
 **Project Area:** Campus and community services  
-**Status:** Week 2 — Frontend Foundations (Next.js App Router + Tailwind CSS)
+**Status:** Week 2 — frontend foundations (Next.js App Router + Tailwind CSS)
 
 ---
 
-## Problem & Target Users
+## Why this project
 
-Undergraduate students and student club coordinators at universities juggle exam schedules, fee deadlines, internship forms, and club events across busy chat groups, email threads, and long PDF circulars, frequently missing critical dates.
+Students and club coordinators receive exam dates, fee windows, internship forms and event updates through many separate channels. Important details get buried and deadlines slip past. Inbox2Action brings them together in one place.
 
-## Core Features
+## Planned features
 
-- **Quick Notice Input:** Paste raw text or upload college PDF circulars and screenshots for instant parsing.
-- **Role-Based Accounts:** Students manage personal schedules while club coordinators publish verified campus announcements.
-- **Deadline Timeline:** View upcoming dates in a chronological list and calendar, filtered by exams, fees, or clubs.
-- **Priority & Checklists:** Track task status with countdown badges, portal links, room numbers, and document checklists.
-- **Calendar Sync (.ics):** Export any deadline to Google or Apple Calendar in one click.
+- **Notice capture** — paste a message or upload a circular or screenshot.
+- **Student and coordinator roles** — private schedules for students, verified announcements from coordinators.
+- **Timeline view** — upcoming dates in time order, filtered by exams, fees or clubs.
+- **Status and checklists** — pending / in progress / done, days remaining, and tick-off lists for documents, links and venues.
+- **Calendar export** — download any deadline as an `.ics` file.
 
-## AI Feature
+## AI feature
 
-- **Automated Notice Extractor:** Powered by the **Google Gemini API** to extract dates, times, venues, links, and action steps from messy text, PDFs, and screenshots into structured JSON task cards.
+A notice reader using the **Google Gemini API** that converts messy text, PDFs and images into an editable task card with date, time, venue, links and next steps.
 
-## Tech Stack
+## Tech stack
 
-- **Frontend:** Next.js (React, App Router)
-- **Styling:** Tailwind CSS v4
-- **Backend:** Node.js (Express) *(Week 3+)*
-- **Database:** MongoDB (Atlas) *(Week 3+)*
-- **Authentication:** JWT with role-based access (Student / Club Coordinator) *(Week 5)*
-- **AI API:** Google Gemini API *(Week 7)*
-- **Deployment:** Vercel (frontend) + Render (backend)
+| Layer | Choice | When |
+| --- | --- | --- |
+| Frontend | Next.js (React, App Router), Tailwind CSS v4 | Week 2 (done) |
+| Backend | Node.js, Express | Week 3 onwards |
+| Database | MongoDB Atlas | Week 3 onwards |
+| Auth | JWT with role checks | Week 5 |
+| AI | Google Gemini API | Week 7 |
+| Hosting | Vercel (frontend), Render (backend) | Later weeks |
 
-## Setup
+## Getting started
 
-### Frontend (Week 2 Skeleton)
+Frontend skeleton:
 
 ```bash
 cd frontend
@@ -45,44 +46,32 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000` to view the running frontend skeleton (`/`, `/dashboard`, `/extractor`, `/about`, `/login`).
+Then open `http://localhost:3000`. Routes available now: `/`, `/dashboard`, `/extractor`, `/about`, `/login`.
 
-### Backend — coming soon
+Backend setup instructions will be added in Week 3.
 
-Backend API setup instructions, MongoDB schemas, and `.env.example` will be added in Week 3.
-
-## Repository Structure
+## Repository layout
 
 ```text
 .
-├── frontend/                  # Next.js App Router + Tailwind CSS frontend
-│   ├── app/                   # Routes: /, /dashboard, /extractor, /about, /login
-│   └── components/            # Reusable Navbar, Hero, Card, Footer components
-├── backend/                   # Node.js (Express) + MongoDB + Gemini API (placeholder)
-├── docs/
-│   ├── wireframes/            # 6 lo-fi grayscale wireframes (SVG + PDF)
-│   ├── screenshots/           # Desktop, mobile, and dashboard app screenshots
-│   ├── W1_FS_TBI-26201563.pdf # Week 1 Submission Pack
-│   └── W2_FS_TBI-26201563.pdf # Week 2 Submission Pack
-├── PROJECT_BRIEF.md           # Approved 200-word Project Brief
+├── frontend/     Next.js app (app/ routes, components/ shared UI)
+├── backend/      Express + MongoDB + Gemini API (placeholder)
+├── docs/         Wireframes, screenshots and weekly submission PDFs
+├── PROJECT_BRIEF.md
 ├── .gitignore
 ├── LICENSE
 └── README.md
 ```
 
-## Progress Checklist
+## Progress
 
-### Week 1 — Orientation & Project Setup
-- [x] Dev environment verified (VS Code, Node.js, Git, AI coding assistant)
-- [x] Project area and app idea locked (`Inbox2Action`)
-- [x] 200-word Project Brief finalized (`PROJECT_BRIEF.md`) & PoC approved
-- [x] GitHub repository initialized and pushed (`yatharth-20/inbox2action`)
-- [x] Vercel connected & GitHub Student Developer Pack active
+**Week 1 — setup**
+- [x] Tools verified, project chosen, brief written and approved
+- [x] Repository created and pushed, Vercel connected, Student Developer Pack active
 
-### Week 2 — Frontend Foundations
-- [x] 6 lo-fi grayscale wireframes designed (Home, Dashboard, Detail View, Login/Signup, AI Extractor, Settings)
-- [x] Next.js App Router + Tailwind CSS bootstrapped in `/frontend`
-- [x] 4 reusable components built in `/frontend/components` (`Navbar`, `Hero`, `Card`, `Footer`)
-- [x] Home page + 4 App Router pages (`/dashboard`, `/extractor`, `/about`, `/login`) implemented
-- [x] Desktop, mobile, and Dashboard screenshots captured and verified
-- [x] Week 2 Submission Pack generated (`docs/W2_FS_TBI-26201563.pdf`)
+**Week 2 — frontend foundations**
+- [x] Six low-fidelity wireframes
+- [x] Next.js and Tailwind CSS bootstrapped in `/frontend`
+- [x] Shared components: `Navbar`, `Hero`, `Card`, `Footer`
+- [x] Home page plus `/dashboard`, `/extractor`, `/about`, `/login`
+- [x] Screenshots and Week 2 submission PDF

@@ -3,10 +3,10 @@ export default function LoginPage() {
     <section className="mx-auto flex max-w-md flex-col justify-center px-4 py-12 sm:px-6">
       <div className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
         <h1 className="text-2xl font-extrabold tracking-tight text-slate-900">
-          Sign In to Inbox2Action
+          Sign in
         </h1>
         <p className="mt-2 text-sm text-slate-600">
-          Role-based JWT authentication for Students and Club Coordinators will be connected in Week 5. This is the Week 2 route shell.
+          Sign-in for students and club coordinators will work once authentication is added in Week 5. For now this is only the page layout.
         </p>
 
         <form className="mt-6 space-y-4">
@@ -41,7 +41,7 @@ export default function LoginPage() {
             disabled
             className="w-full rounded-lg bg-blue-900/60 py-2.5 text-sm font-semibold text-white cursor-not-allowed"
           >
-            Sign In (Auth Coming in Week 5)
+            Sign in (available Week 5)
           </button>
         </form>
       </div>
